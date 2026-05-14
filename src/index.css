@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson: #e23744;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  :root {
+    --bg-color: #030305;
+  }
+  body {
+    background-color: var(--bg-color);
+    color: #f4f4f5;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.mesh-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  background-color: #050508;
+  background-image: 
+    radial-gradient(circle at 10% 40%, rgba(226, 55, 68, 0.15), transparent 40%),
+    radial-gradient(circle at 90% 20%, rgba(138, 43, 226, 0.1), transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(226, 55, 68, 0.1), transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 100, 100, 0.05), transparent 40%);
+  filter: blur(80px);
+}
