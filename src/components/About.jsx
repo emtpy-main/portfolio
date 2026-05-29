@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { SiLeetcode, SiCodechef, SiGithub } from 'react-icons/si';
-
+import { HiDocumentText } from "react-icons/hi2";
 const education = [
   {
     year: "2018 - 2019",
@@ -27,13 +27,13 @@ const profiles = [
   {
     name: "LeetCode",
     icon: <SiLeetcode className="text-[#FFA116]" />,
-    link: "https://leetcode.com/u/user/",
+    link: "https://leetcode.com/u/empty_main/",
     stat: "Knight (1850+)"
   },
   {
     name: "CodeChef",
     icon: <SiCodechef className="text-[#5B4638]" />,
-    link: "https://www.codechef.com/users/user",
+    link: "https://www.codechef.com/users/empty_main",
     stat: "2-Star"
   },
   {
@@ -41,17 +41,24 @@ const profiles = [
     icon: <SiGithub className="text-white" />,
     link: "https://github.com/emtpy-main",
     stat: "Open Source"
+  }, {
+    name: "Resume",
+    icon: <HiDocumentText className="text-blue-400" />,
+    link: "/Pratik_Resume(hwi).pdf",
+    stat: "PDF",
+    download: "Pratik_Singh_Resume.pdf"
   }
 ];
 
 export default function About() {
   return (
+
     <section id="about" className="relative w-full py-32 px-6 md:px-12 lg:px-24">
       <div className="max-w-screen-xl mx-auto flex flex-col lg:flex-row gap-16 lg:gap-24">
-        
+
         {/* Left Column: Details & Education */}
         <div className="flex-[1.5]">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
@@ -60,7 +67,7 @@ export default function About() {
           >
             ABOUT <span className="text-crimson">ME</span>
           </motion.h2>
-          
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -78,13 +85,13 @@ export default function About() {
             <h3 className="text-xl font-bold text-white mb-6 tracking-widest border-l-4 border-crimson pl-4">
               EDUCATION JOURNEY
             </h3>
-            
+
             <div className="relative flex flex-col md:flex-row gap-8 md:gap-4 ml-0">
               {/* Horizontal Line for Desktop */}
               <div className="absolute top-2 left-0 w-full h-[1px] bg-white/10 hidden md:block" />
-              
+
               {education.map((item, index) => (
-                <motion.div 
+                <motion.div
                   key={index}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -94,7 +101,7 @@ export default function About() {
                 >
                   {/* Point for desktop */}
                   <div className="hidden md:block absolute -top-[5px] left-0 w-3 h-3 rounded-full bg-crimson shadow-[0_0_8px_rgba(226,55,68,0.5)] z-10" />
-                  
+
                   <div className="md:pt-6">
                     <span className="text-crimson text-xs font-medium">{item.year}</span>
                     <h4 className="text-base font-bold text-white mt-1 leading-tight">{item.title}</h4>
@@ -114,7 +121,7 @@ export default function About() {
           <h3 className="text-xl font-bold text-white mb-6 tracking-widest border-l-4 border-crimson pl-4">
             PROFILES
           </h3>
-          
+
           <div className="flex flex-wrap gap-6">
             {profiles.map((profile, index) => (
               <motion.a
@@ -122,6 +129,7 @@ export default function About() {
                 href={profile.link}
                 target="_blank"
                 rel="noreferrer"
+                download={profile.download}
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.05 }}
@@ -142,10 +150,10 @@ export default function About() {
 
           {/* Additional Visual Element */}
           <div className="mt-8 p-6 rounded-2xl border border-white/10 bg-gradient-to-br from-crimson/10 to-transparent backdrop-blur-xl relative overflow-hidden">
-             <div className="absolute -right-4 -bottom-4 text-6xl opacity-5 font-black italic">PRATIK</div>
-             <p className="text-zinc-300 italic text-sm leading-relaxed">
-               "Pushing boundaries at the intersection of engineering and design."
-             </p>
+            <div className="absolute -right-4 -bottom-4 text-6xl opacity-5 font-black italic">PRATIK</div>
+            <p className="text-zinc-300 italic text-sm leading-relaxed">
+              "Pushing boundaries at the intersection of engineering and design."
+            </p>
           </div>
         </div>
 

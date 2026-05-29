@@ -12,8 +12,8 @@ const contactInfo = [
   {
     icon: <FiPhone />,
     label: "Phone",
-    value: "+91 8178991328",
-    link: "tel:+918178991328"
+    value: "+91 XXXXXXXXXX",
+    link: "tel:+91XXXXXXXXXX"
   },
   {
     icon: <FiLinkedin />,
@@ -34,20 +34,20 @@ export default function Contact() {
     <section id="contact" className="relative w-full py-32 px-6 md:px-12 lg:px-24 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-crimson/5 rounded-full blur-[120px] pointer-events-none" />
-      
+
       <div className="max-w-screen-xl mx-auto relative z-10">
         <div className="flex flex-col lg:flex-row items-center lg:items-start gap-16">
-          
+
           {/* Left: Call to Action */}
           <div className="flex-1 text-center lg:text-left">
-            <motion.span 
+            <motion.span
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               className="text-crimson font-bold tracking-[0.3em] uppercase text-xs mb-4 block"
             >
               Contact
             </motion.span>
-            <motion.h2 
+            <motion.h2
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
@@ -56,7 +56,7 @@ export default function Contact() {
             >
               LET'S <br /> <span className="text-crimson">CONNECT.</span>
             </motion.h2>
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.2 }}
@@ -66,7 +66,7 @@ export default function Contact() {
               Have a project in mind or just want to discuss tech? I'm always open to new opportunities.
             </motion.p>
 
-            <motion.a 
+            <motion.a
               href="mailto:singhpratik2210@gmail.com"
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}

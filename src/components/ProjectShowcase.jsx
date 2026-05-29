@@ -5,6 +5,8 @@ import imgDeployDash from '../assets/deployDash-landing.png';
 import imgZesto from '../assets/zesto-landing.png';
 import imgSpace from '../assets/space-landing.png';
 import imgNetflixGPT from '../assets/netflixGpt-home.png';
+import aura_clinic from '../assets/aura_clinic.png';
+
 const projects = [
   {
     id: 1,
@@ -18,9 +20,21 @@ const projects = [
     demo: 'https://netflix-gpt-psi-lilac.vercel.app/browse',
     techStack: ['React', 'Redux Toolkit', 'OpenAI API', 'TMDB API', 'Tailwind CSS']
   },
-
   {
     id: 2,
+    title: 'Aura Clinic',
+    category: 'Patient Appointment Management System',
+    description: 'A digital healthcare scheduling node. Seamlessly connect patients with medical specialists, manage clinic capacity, and prevent reservation conflicts.',
+    image: aura_clinic,
+    size: 'lg',
+    yOffset: 20,
+    github: 'https://github.com/emtpy-main/Aura-clinic-Patient-Appointment-Book-system',
+    demo: 'https://aura-clinic-patient-appointment-boo.vercel.app/',
+    techStack: ['React', 'Redux Icon', 'Express', 'MongoDB', 'Tailwind CSS']
+  },
+
+  {
+    id: 3,
     title: 'Zesto',
     category: 'Microservices Food Delivery',
     description: 'Zesto is a high-scale food delivery platform engineered with a modular microservices architecture, managing a complex three-tier ecosystem of customers, sellers, and riders.',
@@ -33,7 +47,7 @@ const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     title: 'Space',
     category: 'WebRTC Communication',
     description: 'Space is a modular communication platform designed for seamless real-time interaction. It leverages cutting-edge web protocols for text messaging and high-quality peer-to-peer video conferencing.',
@@ -45,7 +59,7 @@ const projects = [
     techStack: ['React', 'Socket.io', 'WebRTC', 'Tailwind CSS', 'Node.js']
   },
   {
-    id: 4,
+    id: 5,
     title: 'BetterLoop',
     category: 'Intelligent Recovery System',
     description: 'BetterLoop is a sophisticated wellness platform that utilizes behavioral analysis to provide personalized recovery plans, dynamically modifying plans based on daily logs and progress.',
@@ -57,7 +71,7 @@ const projects = [
     techStack: ['React', 'Redux', 'Node.js', 'MongoDB', 'Framer Motion']
   },
   {
-    id: 5,
+    id: 6,
     title: 'DeployDash',
     category: 'Agentic DevOps Tool',
     description: 'DeployDash is an intelligent "Agentic DevOps" tool designed to bridge the gap between development and deployment. It automates the heavy lifting of infrastructure by generating optimized Docker images and deployment hooks on the fly.',
